@@ -1,0 +1,15 @@
+# Ignore dependencies
+node_modules/
+backend/node_modules/
+user-manager/node_modules/
+
+# Ignore secrets
+.env
+
+# Ignore build files
+dist/
+build/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
